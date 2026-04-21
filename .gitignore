@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# Training data (auto-downloaded by step06)
+data/
+
+# Trained model checkpoint
+tinygpt_checkpoint.pth
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
