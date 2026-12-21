@@ -167,3 +167,9 @@ learn_model_training/
 - Training data: [Tiny Shakespeare](https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt) by Andrej Karpathy
 - Architecture based on: [Attention Is All You Need](https://arxiv.org/abs/1706.03762) (Vaswani et al., 2017)
 - Implementation style inspired by: [nanoGPT](https://github.com/karpathy/nanoGPT) by Andrej Karpathy
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License).
